@@ -1,0 +1,8 @@
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.menu-item img { width: 100%; height: auto; border-radius: 8px; }
+.menu-item .price { color: var(--muted); }
+.badge { background: #d9efd5; color: #2f6b2a; padding: 2px 8px; border-radius: 12px; font-size: 0.8rem; }
