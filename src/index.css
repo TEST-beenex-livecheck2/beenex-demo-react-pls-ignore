@@ -1,0 +1,14 @@
+:root {
+  --brand: #8a4b2a;
+  --text: #2b2118;
+  --muted: #6d625a;
+  --bg: #fffaf4;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body { margin: 0; }
+main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+h1, h2 { color: var(--brand); }
+section { padding: 32px 0; border-bottom: 1px solid #eadfd3; }
